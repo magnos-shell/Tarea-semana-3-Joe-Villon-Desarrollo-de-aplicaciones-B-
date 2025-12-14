@@ -1,0 +1,198 @@
+/* ----------------------------------
+   1. Colores Personalizados (Variables)
+   ---------------------------------- */
+:root {
+    --color-primario: #007bff;      /* Azul: para encabezados, botones, fondo de thead */
+    --color-secundario: #6c757d;    /* Gris oscuro: para texto principal */
+    --color-fondo-claro: #f8f9fa;   /* Gris muy claro: fondo general */
+    --color-borde: #dee2e6;         /* Borde gris claro */
+    --color-enfasis: #28a745;       /* Verde: para botones o énfasis */
+}
+
+/* Estilos Base del Cuerpo */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: var(--color-fondo-claro);
+    color: var(--color-secundario);
+    margin: 0;
+    line-height: 1.6;
+}
+
+main {
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ----------------------------------
+   Estilos de HEADER y NAV
+   ---------------------------------- */
+header {
+    background-color: var(--color-primario);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 2.2em;
+    margin-top: 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-bottom: 2px solid transparent;
+    transition: border-bottom 0.3s;
+}
+
+nav a:hover {
+    border-bottom: 2px solid white;
+}
+
+/* ----------------------------------
+   2. Estilos a Encabezados y Párrafos
+   ---------------------------------- */
+h2 {
+    color: var(--color-primario);
+    border-bottom: 3px solid var(--color-primario);
+    padding-bottom: 10px;
+    margin-top: 30px;
+    font-size: 1.8em;
+}
+
+h3, h4 {
+    color: #333;
+    margin-top: 20px;
+}
+
+p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* Formato adicional: <strong> y <em> */
+strong {
+    color: var(--color-primario);
+    font-weight: 700;
+}
+
+em {
+    font-style: italic;
+    color: #dc3545; /* Rojo para énfasis fuerte */
+}
+
+/* ----------------------------------
+   Estilos a Listas y Multimedia
+   ---------------------------------- */
+ul, ol {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+img, video {
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 100%; /* Hace que sean responsivos */
+    height: auto;
+}
+
+/* ----------------------------------
+   3. Estilos a la Tabla
+   ---------------------------------- */
+table {
+    width: 100%;
+    margin: 20px 0;
+    border-collapse: collapse;
+}
+
+/* Estilo al encabezado de la tabla */
+thead th {
+    background-color: var(--color-primario);
+    color: white;
+    padding: 12px;
+    text-align: left;
+    border: 1px solid var(--color-primario);
+}
+
+/* Estilo de los bordes y el cuerpo de la tabla */
+table, td {
+    border: 1px solid var(--color-borde);
+}
+
+tbody tr:nth-child(even) { /* Filas pares con un color de fondo diferente */
+    background-color: #f2f2f2;
+}
+
+td {
+    padding: 10px;
+}
+
+/* ----------------------------------
+   3. Estilos al Formulario
+   ---------------------------------- */
+form {
+    background-color: var(--color-fondo-claro);
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid var(--color-borde); /* Borde al formulario */
+    max-width: 450px;
+    margin: 20px auto;
+}
+
+form div {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"], input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--color-borde);
+    border-radius: 4px;
+    box-sizing: border-box; /* Crucial para que el padding no desborde el ancho */
+}
+
+button[type="submit"] {
+    background-color: var(--color-enfasis);
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: #1e7e34;
+}
+
+/* ----------------------------------
+   Estilos de FOOTER
+   ---------------------------------- */
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    background-color: var(--color-secundario);
+    color: white;
+}

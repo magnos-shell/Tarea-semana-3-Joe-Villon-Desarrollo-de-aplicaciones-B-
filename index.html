@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Semana 3 - HTML Semántico y Estructura</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Fundamentos del Desarrollo Web Moderno</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#semantica">Estructura Semántica</a></li>
+                <li><a href="#multimedia">Recursos Multimedia</a></li>
+                <li><a href="#formulario">Contáctanos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="semantica">
+            <h2>La Importancia del HTML5 Semántico</h2>
+            
+            <p>
+                El diseño de páginas web hoy en día requiere más que solo mostrar información. Necesitamos una estructura 
+                que sea clara para los navegadores y lectores de pantalla. Utilizar etiquetas como 
+                <strong>main</strong>, <strong>header</strong>, y <strong>footer</strong> 
+                es <em>vital</em> para la accesibilidad y el SEO.
+            </p>
+
+            <h3>Ventajas de un Buen Marcado</h3>
+            <ol>
+                <li>Mejora el posicionamiento en buscadores (SEO).</li>
+                <li>Facilita la accesibilidad a personas con discapacidad.</li>
+                <li>Organiza el código, haciéndolo más mantenible.</li>
+            </ol>
+            
+        </section>
+
+        <article id="multimedia">
+            <h2>Contenido Multimedia y Recursos</h2>
+
+            <h4>Tipos de Recursos</h4>
+            <ul>
+                <li>Imágenes (.jpg, .png, .svg)</li>
+                <li>Videos (.mp4, .webm)</li>
+                <li>Archivos de audio (.mp3)</li>
+            </ul>
+            
+            <h3>Demostración de Imagen (images.jpg renombrado)</h3>
+            <img src="assets/img/imagen1.jpg" alt="Ilustración de un desarrollador web frente a un código" style="max-width: 400px; display: block; margin: 15px 0;">
+
+            <h3>Video Demostrativo (Video sobre Frontend vs Backend)</h3>
+            <video width="560" height="315" controls>
+                <source src="assets/video/video_frontend_backend.mp4" type="video/mp4">
+                Tu navegador no soporta la etiqueta de video.
+            </video>
+
+            <h4>Documentación Externa</h4>
+            <p>
+                Puedes consultar los estándares de HTML5 directamente en el sitio oficial de 
+                <a href="https://www.w3.org/standards/webdesign/htmlcss" target="_blank">W3C (World Wide Web Consortium)</a>.
+            </p>
+
+        </article>
+        
+        <section>
+            <h2>Tareas Pendientes del Proyecto</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Módulo</th>
+                        <th>Requisito</th>
+                        <th>Estado Actual</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Estructura</td>
+                        <td>Uso de Semántica</td>
+                        <td>Completado</td>
+                    </tr>
+                    <tr>
+                        <td>Multimedia</td>
+                        <td>Imagen y Video</td>
+                        <td>Completado</td>
+                    </tr>
+                    <tr>
+                        <td>Estilos</td>
+                        <td>CSS Básico</td>
+                        <td>Pendiente (Paso 4)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="formulario">
+            <h2>Formulario de Contacto</h2>
+            <form action="#" method="POST">
+                <div>
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div>
+                    <label for="correo">Correo Electrónico:</label>
+                    <input type="email" id="correo" name="correo" required>
+                </div>
+                <button type="submit">Enviar Información</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2024 - Proyecto de la Semana 3. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
